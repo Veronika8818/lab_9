@@ -1,0 +1,11 @@
+D:\3 курс\1 семестр\КПП\lab_9\lab_9\lab_9\bin\Debug\lab_9.exe.config
+D:\3 курс\1 семестр\КПП\lab_9\lab_9\lab_9\bin\Debug\lab_9.exe
+D:\3 курс\1 семестр\КПП\lab_9\lab_9\lab_9\bin\Debug\lab_9.pdb
+D:\3 курс\1 семестр\КПП\lab_9\lab_9\lab_9\obj\Debug\lab_9.csproj.AssemblyReference.cache
+D:\3 курс\1 семестр\КПП\lab_9\lab_9\lab_9\obj\Debug\lab_9.Form1.resources
+D:\3 курс\1 семестр\КПП\lab_9\lab_9\lab_9\obj\Debug\lab_9.Properties.Resources.resources
+D:\3 курс\1 семестр\КПП\lab_9\lab_9\lab_9\obj\Debug\lab_9.csproj.GenerateResource.cache
+D:\3 курс\1 семестр\КПП\lab_9\lab_9\lab_9\obj\Debug\lab_9.csproj.CoreCompileInputs.cache
+D:\3 курс\1 семестр\КПП\lab_9\lab_9\lab_9\obj\Debug\lab_9.exe
+D:\3 курс\1 семестр\КПП\lab_9\lab_9\lab_9\obj\Debug\lab_9.pdb
+D:\3 курс\1 семестр\КПП\lab_9\lab_9\lab_9\obj\Debug\lab_9.exe.config
